@@ -24,15 +24,9 @@ Servidor que recebe comandos MIDI do celular via WebSocket e envia pro loopMIDI 
    ```
    npm start
    ```
-3. Anote o IP que aparecer (ex: 192.168.1.105)
-
 ### Celular
-1. Abra o arquivo `controller.html` no navegador do celular
-   - OU hospede ele em algum lugar e acesse pela URL
-2. Digite o IP do PC e clique em Conectar
-3. Use normalmente!
+1. Acesse o ip que aparece no terminal pelo navegador http://SEU_IP:3000
 
 ## Observações
-
 - PC e celular precisam estar no mesmo Wi-Fi
 - O Ableton precisa ter o loopMIDI Port ativo em Preferences → MIDI → Input Ports
